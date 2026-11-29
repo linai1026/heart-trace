@@ -1,72 +1,333 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>隐私政策 - 心迹 heart-trace</title>
-  <style>
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
-      line-height: 1.7;
-      color: #333;
-      background: #f7f7f7;
-      padding: 24px 16px;
-    }
-    .container {
-      max-width: 720px;
-      margin: 0 auto;
-      background: #fff;
-      padding: 32px 28px;
-      border-radius: 12px;
-      box-shadow: 0 2px 12px rgba(0,0,0,0.06);
-    }
-    h1 { font-size: 24px; margin-bottom: 8px; color: #111; }
-    .date { color: #888; font-size: 14px; margin-bottom: 24px; }
-    h2 { font-size: 18px; margin: 24px 0 10px; color: #111; }
-    p, li { font-size: 15px; margin-bottom: 10px; color: #444; }
-    ul { padding-left: 20px; }
-    .lang-switch { text-align: right; margin-bottom: 16px; }
-    .lang-switch a { font-size: 14px; color: #007aff; text-decoration: none; }
-    footer { margin-top: 32px; padding-top: 16px; border-top: 1px solid #eee; color: #999; font-size: 13px; text-align: center; }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HeartTrace - Privacy Policy</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f5f5f7;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        header h1 {
+            font-size: 2.5em;
+            color: #6C5CE7;
+            margin-bottom: 10px;
+        }
+
+        header .subtitle {
+            color: #666;
+            font-size: 1.1em;
+        }
+
+        .last-updated {
+            text-align: center;
+            color: #888;
+            font-size: 0.9em;
+            margin-bottom: 30px;
+        }
+
+        section {
+            background: white;
+            padding: 30px;
+            margin-bottom: 20px;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+
+        h2 {
+            color: #6C5CE7;
+            margin-bottom: 15px;
+            font-size: 1.5em;
+            border-bottom: 2px solid #f0f0f0;
+            padding-bottom: 10px;
+        }
+
+        h3 {
+            color: #444;
+            margin: 20px 0 10px 0;
+            font-size: 1.2em;
+        }
+
+        p {
+            margin-bottom: 15px;
+        }
+
+        ul {
+            margin: 15px 0;
+            padding-left: 25px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        .highlight {
+            background: #f0f0ff;
+            border-left: 4px solid #6C5CE7;
+            padding: 15px 20px;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+
+        .highlight strong {
+            color: #6C5CE7;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+
+        th, td {
+            padding: 12px 15px;
+            text-align: left;
+            border-bottom: 1px solid #eee;
+        }
+
+        th {
+            background: #f8f8fa;
+            font-weight: 600;
+            color: #555;
+        }
+
+        tr:hover {
+            background: #fafafa;
+        }
+
+        .no-collect {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 10px;
+            margin: 20px 0;
+        }
+
+        .no-collect-item {
+            background: #fff5f5;
+            padding: 10px 15px;
+            border-radius: 6px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .no-collect-item::before {
+            content: "❌";
+        }
+
+        .summary {
+            background: linear-gradient(135deg, #6C5CE7 0%, #a29bfe 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 12px;
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        .summary h2 {
+            color: white;
+            border-bottom: none;
+            margin-bottom: 10px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px 0;
+            color: #888;
+            font-size: 0.9em;
+        }
+
+        footer a {
+            color: #6C5CE7;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 2em;
+            }
+
+            section {
+                padding: 20px;
+            }
+
+            table {
+                font-size: 0.9em;
+            }
+
+            th, td {
+                padding: 8px 10px;
+            }
+        }
+    </style>
 </head>
 <body>
-  <div class="container">
-    <div class="lang-switch"><a href="./privacy-en.html">English</a></div>
+    <div class="container">
+        <header>
+            <h1>🔒 Privacy Policy</h1>
+            <p class="subtitle">HeartTrace - Your Private Diary & Health Companion</p>
+        </header>
 
-    <h1>隐私政策</h1>
-    <p class="date">生效日期：2026 年 11 月 28 日</p>
+        <p class="last-updated">Last updated: November 29, 2026</p>
 
-    <p>「心迹 heart-trace」（以下简称“本 App”）尊重并保护用户的隐私。本隐私政策说明本 App 如何处理你的信息。请你在使用前仔细阅读。</p>
+        <section>
+            <h2>Overview</h2>
+            <div class="highlight">
+                <strong>HeartTrace is designed with privacy as a core principle.</strong> All your data is stored locally on your device. We do not collect, transmit, or store your personal information on any server.
+            </div>
+        </section>
 
-    <h2>一、我们不收集任何个人信息</h2>
-    <p>本 App 是一款<b>纯本地运行</b>的应用，不设账号系统，不接入任何第三方统计、广告或分析 SDK。我们不收集、不上传、不存储你的任何个人信息，包括姓名、手机号、位置、通讯录、设备标识等。</p>
+        <section>
+            <h2>What We Don't Collect</h2>
+            <div class="no-collect">
+                <div class="no-collect-item">No analytics or tracking</div>
+                <div class="no-collect-item">No user behavior monitoring</div>
+                <div class="no-collect-item">No crash reporting</div>
+                <div class="no-collect-item">No advertising identifiers</div>
+                <div class="no-collect-item">No third-party data sharing</div>
+            </div>
+        </section>
 
-    <h2>二、数据全部存储在你的设备上</h2>
-    <p>你在使用中产生的所有数据（如记录内容、偏好设置等）仅保存在你的设备本地，不会传输到任何服务器。你可以随时通过卸载本 App 删除全部本地数据。</p>
-    <ul>
-      <li>数据不出设备：不上传、不备份至云端；</li>
-      <li>无账号体系：无需注册登录，无法被关联到个人；</li>
-      <li>你完全掌控：删除 App 即彻底清除所有数据。</li>
-    </ul>
+        <section>
+            <h2>Data Storage</h2>
+            <p>All data is stored <strong>locally on your device</strong> using WatermelonDB:</p>
+            <ul>
+                <li>Diary entries and attachments</li>
+                <li>Health records (weight, sleep, workouts, meals, water intake)</li>
+                <li>Financial records (transactions, budgets)</li>
+                <li>Habits, goals, and todos</li>
+                <li>Reading logs and media records</li>
+                <li>App settings and preferences</li>
+            </ul>
+            <div class="highlight">
+                <strong>Your data never leaves your device</strong> unless you explicitly export it.
+            </div>
+        </section>
 
-    <h2>三、权限说明</h2>
-    <p>本 App 仅在实现功能所必需时申请相应权限（如涉及），且相关数据同样仅在本机使用，不会上传。你可以随时在系统设置中关闭相关权限。</p>
+        <section>
+            <h2>AI Features</h2>
+            <p>HeartTrace includes local AI features powered by on-device machine learning:</p>
+            <ul>
+                <li><strong>Style Transform:</strong> Rewrites diary entries in different styles</li>
+                <li><strong>Translation:</strong> Translates diary content between languages</li>
+                <li><strong>Health Analysis:</strong> Analyzes your health data and generates reports</li>
+                <li><strong>Finance Analysis:</strong> Analyzes your financial data and provides insights</li>
+            </ul>
+            <div class="highlight">
+                <strong>All AI processing happens entirely on your device.</strong> We use llama.cpp via llama.rn for on-device LLM inference with Qwen3.5 models. The AI model (~1.2GB) is downloaded once and stored locally. <strong>No data is sent to external AI services.</strong>
+            </div>
+        </section>
 
-    <h2>四、儿童隐私</h2>
-    <p>本 App 不面向 13 周岁以下儿童，也不会有意收集儿童的个人信息。由于我们不收集任何信息，儿童使用本 App 同样不会产生个人数据。</p>
+        <section>
+            <h2>Network Access</h2>
+            <p>HeartTrace minimizes network access:</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Feature</th>
+                        <th>Network Required</th>
+                        <th>Destination</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>AI Model Download</td>
+                        <td>Yes (first use only)</td>
+                        <td>hf-mirror.com (HuggingFace mirror)</td>
+                    </tr>
+                    <tr>
+                        <td>Apple Subscription</td>
+                        <td>Yes</td>
+                        <td>Apple servers only</td>
+                    </tr>
+                    <tr>
+                        <td>Weather (optional)</td>
+                        <td>Yes</td>
+                        <td>wttr.in / ipinfo.io</td>
+                    </tr>
+                    <tr>
+                        <td>All other features</td>
+                        <td>No</td>
+                        <td>N/A</td>
+                    </tr>
+                </tbody>
+            </table>
+            <p>The weather feature is <strong>disabled by default</strong> and can be enabled in settings.</p>
+        </section>
 
-    <h2>五、政策更新</h2>
-    <p>若本隐私政策发生变更，我们将在本页面更新内容并修订“生效日期”。建议你定期查阅本页。</p>
+        <section>
+            <h2>Subscription</h2>
+            <p>HeartTrace offers optional premium features via <strong>Apple In-App Purchase</strong>. Payment processing is handled entirely by Apple. We do not receive or store your payment information.</p>
+        </section>
 
-    <h2>六、联系我们</h2>
-    <p>如对本隐私政策有任何疑问，你可以通过以下方式联系我们：</p>
-    <ul>
-      <li>邮箱：your@email.com（请替换为你的真实邮箱）</li>
-    </ul>
+        <section>
+            <h2>Third-Party Services</h2>
+            <p>HeartTrace does <strong>not</strong> integrate with:</p>
+            <ul>
+                <li>Google Analytics / Firebase</li>
+                <li>Facebook SDK</li>
+                <li>Any advertising networks</li>
+                <li>Any crash reporting services (Sentry, Bugsnag, etc.)</li>
+                <li>Any social media SDKs</li>
+            </ul>
+        </section>
 
-    <footer>© 2026 心迹 heart-trace. All rights reserved.</footer>
-  </div>
+        <section>
+            <h2>Data Export</h2>
+            <p>You can export your data at any time:</p>
+            <ul>
+                <li>Export diaries as PDF, HTML, Markdown, or JSON</li>
+                <li>All exports are generated locally on your device</li>
+                <li>You control where exported files are stored</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Children's Privacy</h2>
+            <p>HeartTrace does not knowingly collect personal information from children under 13. Since all data is stored locally, there is no server-side data collection from users of any age.</p>
+        </section>
+
+        <section>
+            <h2>Changes to This Policy</h2>
+            <p>We may update this privacy policy from time to time. Any changes will be posted on this page with an updated revision date.</p>
+        </section>
+
+        <div class="summary">
+            <h2>Summary</h2>
+            <p>HeartTrace is a privacy-first app. Your diary, health data, and financial records stay on your device. AI features run locally. No tracking. No servers. No surprises.</p>
+        </div>
+
+        <footer>
+            <p>© 2026 HeartTrace. Built with privacy in mind.</p>
+            <p>
+                <a href="https://github.com/yourusername/hearttrace">GitHub Repository</a>
+            </p>
+        </footer>
+    </div>
 </body>
 </html>
